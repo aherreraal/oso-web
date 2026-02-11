@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para ti 🐻</title>
+
+<style>
+body {
+    background-color: #ffd6ec;
+    text-align: center;
+    font-family: Arial;
+}
+
+img {
+    width: 250px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ff4da6;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Hola 🐻</h1>
+<p>Presiona el botón sorpresa</p>
+
+<img src="oso.png" alt="Osito">
+
+<br>
+
+<button onclick="sorpresa()">🎁 Sorpresa</button>
+
+<audio id="musica" src="music.mp3"></audio>
+
+<script>
+function sorpresa() {
+    document.getElementById("musica").play();
+    alert("❤️ I hope you like it ❤️");
+}
+</script>
+
+</body>
+</html>
